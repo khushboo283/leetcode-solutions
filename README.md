@@ -228,6 +228,7 @@ New solutions are added automatically whenever I solve an accepted LeetCode prob
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/khushboo283/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/khushboo283/leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/khushboo283/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/khushboo283/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Function
 |  |
 | ------- |
@@ -489,6 +490,7 @@ New solutions are added automatically whenever I solve an accepted LeetCode prob
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/khushboo283/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/khushboo283/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/khushboo283/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/khushboo283/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
