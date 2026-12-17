@@ -307,6 +307,7 @@ New solutions are added automatically whenever I solve an accepted LeetCode prob
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/khushboo283/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/khushboo283/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/khushboo283/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/khushboo283/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/khushboo283/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/khushboo283/leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/khushboo283/leetcode-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -657,6 +658,7 @@ New solutions are added automatically whenever I solve an accepted LeetCode prob
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/khushboo283/leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/khushboo283/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/khushboo283/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/khushboo283/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Nim Game
 |  |
